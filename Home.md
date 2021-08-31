@@ -5,3 +5,9 @@ This is a wiki developed to track the job done in the Jenkins server. It has bee
 # Jenkins Pipeline:
 
 A Jenkins Pipeline project has been made which will serve as a demo of the main pipeline of the project currently involved with.
+
+## date:2021/08/30: 
+
+# Jenkins pipeline job through git to eks:
+
+A pipeline in jenkins has been built which will get input from git and make changes in eks.

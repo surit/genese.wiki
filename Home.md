@@ -11,3 +11,7 @@ A Jenkins Pipeline project has been made which will serve as a demo of the main 
 # Jenkins pipeline job through git to eks:
 
 A pipeline in jenkins has been built which will get input from git and make changes in eks.
+
+## date: 09/02:
+
+# Modified the above task to be a parametrized job.
